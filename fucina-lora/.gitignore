@@ -1,0 +1,7 @@
+venv-train/
+venv-gui/
+sd-scripts/
+modelli-tagger/
+progetti/
+impostazioni.json
+__pycache__/
